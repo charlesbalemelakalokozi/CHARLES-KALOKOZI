@@ -1,3 +1,9 @@
+
+CHARLES BALEMELA KALOKOZI
+14320060/T.24
+ICT-M 2
+
+
 # Student Registration System
 
 A comprehensive web-based student registration system built with PHP and MySQL. This application allows educational institutions to efficiently manage student registrations, including creating, reading, updating, and deleting student records.
