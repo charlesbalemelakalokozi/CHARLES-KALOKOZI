@@ -124,13 +124,13 @@ The registration form collects the following information:
    - Shows registration number, full name, gender, programme, email, phone, and registration date
 
 3. **Edit Student**
-   - Click the "✏️ Edit" button in the Actions column
+   - Click the " Edit" button in the Actions column
    - Form is populated with existing student data
    - Update information as needed
    - Click "UPDATE STUDENT" to save changes
 
 4. **Delete Student**
-   - Click the "🗑️ Delete" button in the Actions column
+   - Click the " Delete" button in the Actions column
    - Confirm deletion in the popup dialog
    - Student record is permanently removed
 
@@ -173,7 +173,7 @@ STUDENT_REGISTRATION_SYSTEM/
 ### Editing a Student Record
 
 1. In the "Registered Students" table, find the student
-2. Click the "✏️ Edit" button
+2. Click the " Edit" button
 3. The registration form will populate with the student's current information
 4. Make your changes
 5. Click "UPDATE STUDENT"
